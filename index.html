@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories - A Romantic Collage</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .title {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            font-size: 3em;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+            font-size: 1.3em;
+            font-style: italic;
+        }
+
+        .collage {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            perspective: 1000px;
+        }
+
+        .photo-frame {
+            position: relative;
+            aspect-ratio: 1;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            cursor: pointer;
+            transform-style: preserve-3d;
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            padding: 20px;
+        }
+
+        .photo-frame:hover .photo-overlay {
+            opacity: 1;
+        }
+
+        .overlay-text {
+            color: white;
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: 500;
+            line-height: 1.6;
+            animation: fadeInText 0.5s ease;
+        }
+
+        @keyframes fadeInText {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .heart {
+            color: #ff6b9d;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .placeholder {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 3em;
+        }
+
+        .bottom-message {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            font-size: 1.2em;
+            font-style: italic;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2em;
+            }
+
+            .collage {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">💕 Our Beautiful Memories 💕</h1>
+        <p class="subtitle">Every moment with you is precious</p>
+
+        <div class="collage">
+            <!-- Photo 1 -->
+            <div class="photo-frame">
+                <img src="1.jpg" alt="Memory 1">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        Your smile lights up my entire world
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div class="photo-frame">
+                <img src="2.jpg" alt="Memory 2">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        You are the most beautiful soul I know
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="photo-frame">
+                <img src="3.jpg" alt="Memory 3">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        Your beauty takes my breath away
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 4 -->
+            <div class="photo-frame">
+                <img src="4.jpg" alt="Memory 4">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        Every moment with you is a treasure
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 5 -->
+            <div class="photo-frame">
+                <img src="5.jpg" alt="Memory 5">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        You're my greatest adventure
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 6 -->
+            <div class="photo-frame">
+                <img src="6.jpg" alt="Memory 6">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        Your kindness inspires me daily
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 7 -->
+            <div class="photo-frame">
+                <img src="7.jpg" alt="Memory 7">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        I fall for you more each day
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 8 -->
+            <div class="photo-frame">
+                <img src="8.jpg" alt="Memory 8">
+                <div class="photo-overlay">
+                    <div class="overlay-text">
+                        <div class="heart">❤️</div>
+                        Thank you for being you
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="bottom-message">I'm sorry & I love you ❤️</p>
+    </div>
+</body>
+</html>
